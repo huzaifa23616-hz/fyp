@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165992748576",
+    "project_id": "skin-disease-app-7d647",
+    "storage_bucket": "skin-disease-app-7d647.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165992748576:android:f66f0f4ebd0bfb042b4e45",
+        "android_client_info": {
+          "package_name": "com.example.skin_disease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuIRMBbxLOjwgQTzxKdJerZXq3rVQLHsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
